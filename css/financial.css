@@ -1,0 +1,108 @@
+.financial {
+  max-width: 1100px;
+  margin: auto;
+  padding: 120px 40px;
+}
+
+.fin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.fin-title {
+  font-size: 56px;
+}
+
+.last-updated {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.fin-block {
+  margin-bottom: 60px;
+}
+
+.label {
+  color: var(--accent);
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.value {
+  font-size: 28px;
+}
+
+.sub {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* 🔥 FULL WIDTH SPLIT */
+.allocation-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* LEFT SIDE TEXT */
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* RIGHT SIDE DONUT */
+.donut {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+
+  background: conic-gradient(
+    #00ff88 0% 69%,
+    #ffaa00 69% 85%,
+    #00ccff 85% 100%
+  );
+
+  position: relative;
+}
+
+.donut::after {
+  content: "";
+  position: absolute;
+  inset: 35px;
+  background: #0b0b0b;
+  border-radius: 50%;
+}
+
+/* DOTS */
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.stocks { background: #00ff88; }
+.metals { background: #ffaa00; }
+.crypto { background: #00ccff; }
+
+/* POSITIONS */
+.pos {
+  margin: 10px 0;
+}
+
+.pos.positive {
+  color: #00ff88;
+}
+
+.pos.negative {
+  color: #ff4d4d;
+}
+
+/* STRATEGY */
+.strategy {
+  color: var(--muted);
+  line-height: 1.6;
+}

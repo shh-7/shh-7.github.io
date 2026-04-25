@@ -1,0 +1,86 @@
+.technical {
+  max-width: 900px;
+  margin: auto;
+  padding: 120px 40px;
+}
+
+.tech-header {
+  margin-bottom: 50px;
+}
+
+.tech-title {
+  font-size: 56px;
+}
+
+.tech-block {
+  margin-bottom: 50px;
+}
+
+.label {
+  color: var(--accent);
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* DOMAINS */
+.domains {
+  display: flex;
+  gap: 12px;
+}
+
+.chip {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+/* PROJECTS */
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.project {
+  padding: 20px;
+  border-radius: 16px;
+  background: #111;
+  border: 1px solid #222;
+  transition: 0.3s;
+}
+
+.project:hover {
+  border: 1px solid var(--accent);
+  transform: translateY(-4px);
+}
+
+.project h3 {
+  margin-bottom: 5px;
+}
+
+.project p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.project span {
+  color: var(--accent);
+  font-size: 12px;
+}
+
+/* SKILLS + TOOLS */
+.skills,
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills span,
+.tools span {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #111;
+  border: 1px solid #222;
+}

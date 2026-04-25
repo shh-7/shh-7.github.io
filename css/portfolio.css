@@ -1,0 +1,105 @@
+/* TOP BAR */
+.top-bar {
+  position: absolute;
+  top: 20px;
+  left: 40px;
+  right: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.back-btn {
+  color: var(--muted);
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.back-btn:hover {
+  color: var(--accent);
+}
+
+/* PAGE */
+.portfolio {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* TITLE */
+.portfolio-title {
+  font-size: 64px;
+  margin-bottom: 60px;
+}
+
+/* PANELS */
+.portfolio-actions {
+  display: flex;
+  gap: 50px;
+}
+
+/* BUTTON */
+.domain-btn {
+  width: 420px;
+  height: 260px;
+  border-radius: 24px;
+
+  position: relative;
+  overflow: hidden;
+
+  text-decoration: none;
+  transition: 0.4s ease;
+
+  border: 1px solid rgba(0,255,136,0.2);
+}
+
+/* IMAGES */
+.tech {
+  background: url("../assets/tech.png") center/cover no-repeat;
+}
+
+.finance {
+  background: url("../assets/fin.png") center/cover no-repeat;
+}
+
+/* OVERLAY */
+.domain-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  transition: 0.3s;
+}
+
+/* LABEL */
+.label {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: var(--accent);
+  font-size: 18px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+/* HOVER */
+.domain-btn:hover {
+  transform: translateY(-10px) scale(1.06);
+  background-size: 115%;
+  border: 1px solid var(--accent);
+
+  box-shadow:
+    0 0 20px rgba(0,255,136,0.7),
+    0 0 50px rgba(0,255,136,0.4),
+    0 0 100px rgba(0,255,136,0.2);
+}
+
+.domain-btn:hover::after {
+  background: rgba(0,0,0,0.3);
+}
+
+.domain-btn:hover .label {
+  opacity: 1;
+  transform: translateY(-5px);
+}
